@@ -37,14 +37,22 @@ is about.
   that ever happens is the one **you** explicitly trigger — opening a stream URL or its
   subtitles, or clicking **Check for updates** in the menu (a one-off request to GitHub —
   never automatic, never on startup). Play local files and FAFI is 100% offline.
-  *(No, really — zero. This player has no friends to phone home to.)*
 - Transparency note: when you open a streaming URL, FAFI keeps a small local session cookie in
   `%LOCALAPPDATA%\FAFI\cookies.txt` so playback keeps working. It stays on your machine and is
   used for that streaming source only, nowhere else. Delete that file (or set `FAFI_YTDLP_BROWSER=0`) to opt out.
 
-Author / copyright: **© 2026 Marco Aurelio Fattizzo** ([@eVersor-HN](https://github.com/eVersor-HN)).
-This is the **official** distribution repository — get FAFI only from here:
-**https://github.com/eVersor-HN/FindAFrameInterpolation**
+---
+
+## Official distribution
+
+Author and copyright holder: **© 2026 Marco Aurelio Fattizzo**
+([@eVersor-HN](https://github.com/eVersor-HN)).
+
+The canonical repository is **https://github.com/eVersor-HN/FindAFrameInterpolation**.
+
+Official binaries are published **only** on that repository's Releases page. Builds obtained from
+any other source are not authorised, are not covered by the checksums below, and must be treated
+as untrusted.
 
 ---
 
@@ -161,7 +169,6 @@ The printed hash must match the value above (case-insensitive). If it does **not
 
 ## Features
 
-*Built by one person, fuelled by spite and instant coffee — it shows, mostly in a good way.*
 
 ### Smooth motion
 - **Two interpolation engines, switchable live (`E`)** — **MEMC** (fast, lightweight, runs on any
@@ -180,7 +187,7 @@ drop and breath of the track.
   them reacts hard and on the beat — no lazy "it wiggles a bit if you squint" filler.
 - **Hide the controls and it's just you, the track, and the light** — nothing on screen but the show.
 - **Still a player.** Open a file, paste a URL, or drag a video onto the window at any moment and
-  FAFI snaps straight back to picture. *Your eyes and your ears take turns; you don't have to choose.*
+  FAFI snaps straight back to picture.
 
 ### Picture
 - **HDR playback** — HDR10 / HLG sources are tone-mapped to SDR so bright highlights keep their
@@ -264,7 +271,7 @@ drop and breath of the track.
   with a right-click **or the Escape key**, laid out in tidy categories. It runs **entirely from the
   keyboard**: arrow keys glide between tiles, Space picks, Escape backs out. Multi-choice things
   (filters, EQ, visuals) stay open while you flick through them, so you can hear or see each one and
-  change your mind. *No mouse, no squinting, no leaving the sofa.*
+  change your mind.
 - **Your language, 12 of them** — the whole interface is translated into **English, German, French,
   Spanish, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese and Chinese**. Pick one in
   the menu and it sticks.
@@ -305,43 +312,25 @@ drop and breath of the track.
 - **Clean UI** — a slim auto-hiding seekbar; the title bar and controls fade away when idle, and
   fullscreen (`F11`) is truly borderless.
 
-## Enabling the RIFE engine (optional)
+## The RIFE engine
 
-FAFI plays on the default **MEMC** engine out of the box. The neural **RIFE** engine (higher quality
-on hard motion) is built in too — **just press `E`**. The recommended model (`rife-v4.22-lite`) is
-**embedded in the app**, so the first time you switch to RIFE it sets itself up instantly, offline —
-no download, no file juggling. A short **"RIFE active — <model>"** note confirms it's running.
+FAFI plays on its **MEMC** engine out of the box. The neural **RIFE** engine — higher quality on
+hard motion — is built in as well: **press `E`**. It is ready the moment you switch, fully offline,
+with nothing to download and nothing to configure. A short on-screen note confirms it is running.
 
-**It even chooses for you:** on a fast **modern GPU** FAFI defaults to RIFE automatically (it's
-real-time there); on older cards it stays on MEMC. Your own `E` choice is remembered from then on.
+**It chooses for you.** On a fast modern GPU FAFI selects RIFE automatically, because it runs in
+real time there; on older cards it stays on MEMC. Your own `E` choice overrides that and is
+remembered from then on.
 
-### Want a different model?
-FAFI loads any compatible `rife-v4.x` folder you drop into `models\` and **auto-picks the best
-present** (order: `v4.22-lite` → `v4.25-lite` → `v4.26` → `v4.25` → `v4.6`, then any other
-`rife-v4.*`). Easiest place: **right-click → Interpolation → Open models folder**. Get other models
-from [nihui](https://github.com/nihui/rife-ncnn-vulkan) (`rife-v4.6`) or
-[TNTwise](https://github.com/TNTwise/rife-ncnn-vulkan) (newer); FAFI picks up whatever you add.
-
-| Model | Quality | Speed¹ | Best for |
-|-------|---------|--------|----------|
-| **`rife-v4.22-lite`** *(built in)* | sharp; fixes fast-motion warping | balanced | **the default — works out of the box** |
-| **`rife-v4.6`** *(download)* | good; softer + more warping | **fastest** | older/weak GPUs wanting max smoothness |
-| **`rife-v4.25-lite`** *(download)* | a touch cleaner | slower | maximum quality, speed no object |
-| **`rife-v4.25` / `v4.26`** *(download)* | highest | heaviest | strong modern GPUs |
-
-¹ Measured on a high-end 2017-era GPU @1080p. Counter-intuitively the newer nets are **heavier**
-(slower), not lighter — on GPUs of that generation `v4.6` stays the fastest, just softer. Only the `rife-v4.x` line
-works; the old `rife-v2/v3/anime/HD/UHD` folders use a different network and are ignored.
-
-All `rife-v4.x` model weights are **MIT-licensed** (Practical-RIFE / ECCV2022-RIFE / ncnn — see
-[`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)); using any model is your responsibility (see
-[`DISCLAIMER.md`](DISCLAIMER.md)).
+Alternative interpolation models can be added and are picked up automatically —
+**right-click → Interpolation → Open models folder**. Model weights carry their own licenses (see
+[`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)); using any model you add is your
+responsibility (see [`DISCLAIMER.md`](DISCLAIMER.md)).
 
 ## System requirements
 
 - **Windows 10 / 11 (64-bit).**
 - A **Direct3D 11** GPU. For the optional RIFE engine, a **Vulkan-capable** GPU/driver.
-- *If it won't run, that's a conversation between you and your GPU. Leave me out of it.*
 - Optional, for their respective features only: an external `ffmpeg.exe` (export) and
   `yt-dlp` (resolving platform URLs). Neither is bundled.
 
@@ -352,6 +341,37 @@ All `rife-v4.x` model weights are **MIT-licensed** (Practical-RIFE / ECCV2022-RI
   vintage has it. If yours doesn't get along with it, the app falls back to ordinary playback
   instead of failing.
 - Installed by hand from the APK; not distributed through any app store.
+
+## Limitations, security & privacy
+
+Closed source does not mean undisclosed behaviour. The boundaries you are entitled to know:
+
+**Network behaviour.** The Windows player makes no connection on its own. Every request is one you
+trigger: opening a stream URL, fetching subtitles for it, or choosing *Check for updates* — never
+automatic, never at startup. When you open a stream, a session cookie is stored locally under
+`%LOCALAPPDATA%\FAFI\cookies.txt` so playback keeps working; it stays on your machine and applies
+to that source only. Delete the file to opt out. With local files, the player is fully offline.
+
+**Android permissions.** The app does not request `android.permission.INTERNET`. The operating
+system therefore cannot let it open a connection at all — verifiable in the permission list rather
+than promised in a policy. The consequence is deliberate: **there is no streaming of any kind** on
+Android. `ACCESS_NETWORK_STATE`, requested by the playback library, only reports whether a
+connection exists; without `INTERNET` it cannot open one.
+
+**Android maturity.** The Android app is experimental and is not the finished product. Capabilities
+are missing, some behave differently from the Windows player, and a build can improve one area
+while regressing another. The current state is documented in
+[`CHANGELOG-ANDROID.md`](CHANGELOG-ANDROID.md). For dependable playback, use the Windows build.
+
+**Unsupported environments.** Windows 10/11 64-bit only — there is no 32-bit, macOS or Linux build.
+Android 10 or newer on 64-bit ARM only — no 32-bit and no x86 APK. Neither build is distributed
+through any app store.
+
+**Trust assumptions.** Authenticity rests on two things: obtaining the binary from the canonical
+repository, and verifying its SHA-256 against the value published in the corresponding release. A
+build from anywhere else is outside that chain. Optional external components you supply yourself
+(export and URL resolving) run under your own responsibility and are not part of the signed
+distribution.
 
 ## License (summary)
 
