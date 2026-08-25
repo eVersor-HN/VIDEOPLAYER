@@ -134,10 +134,10 @@ the checksum of your download against the published value proves the file is the
 original** and was not tampered with. (The same repository address and this verification hint
 are shown inside the Windows app under **right-click → About FAFI**.)
 
-**Windows — v1.25.0 — `FAFI-Setup.exe`:**
+**Windows — v1.25.1 — `FAFI-Setup.exe`:**
 
 ```
-035fea09f10d89cc2a31f8a74274d992853a85b3c59b75653d5ab567bd6e40e8
+d60d4598da10ab792750656d24d66de19247ed6f0537694cc01440bdceb7c838
 ```
 
 **Android — v1.24.5 — `FAFI.apk`:**

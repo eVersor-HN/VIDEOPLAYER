@@ -4,6 +4,11 @@ Every release, in plain language — what changed for you. Newest first.
 
 ---
 
+## 1.25.1 — 2026-08-25
+- **The installer now matches the new neutral look.** It still carried the old scarlet colour
+  scheme, so the very first thing you saw clashed with the app's own default. Same neutral,
+  monochrome palette throughout now.
+
 ## 1.25.0 — 2026-08-25
 - **A cleaner, more neutral look, with a Monochrome theme built in.** The filter panel, dialogs,
   sliders, the exit screen and the history list now share one consistent, angular style instead of
