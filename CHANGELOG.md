@@ -4,6 +4,22 @@ Every release, in plain language — what changed for you. Newest first.
 
 ---
 
+## 1.25.0 — 2026-08-25
+- **A cleaner, more neutral look, with a Monochrome theme built in.** The filter panel, dialogs,
+  sliders, the exit screen and the history list now share one consistent, angular style instead of
+  the old rounded rainbow trim. Pick your own accent colour, or switch to the new **Monochrome**
+  look (white + cool grey) if you'd rather let the picture do the talking.
+- **Sliders that aren't currently doing anything are shown dimmed** — Strength when Filter is off,
+  Raster outside the curved-tube looks, Tube fill without a curvature selected — so it's obvious at a
+  glance what's actually in effect. They stay adjustable, so you can set them ahead of time.
+- **Cleaned-up labels and translations.** “Audio trk” is spelled out to “Audio track”, on/off
+  switches are now translated consistently with the rest of the menu, and a handful of mixed-up
+  translation entries across languages are fixed.
+- **Smaller fixes:** long history titles now end in “…” instead of cutting off mid-word; the
+  Amplifier tile shows its strength again; the Filters panel keeps its labels on one line and no
+  longer clips at very small window sizes; the app icon is redrawn to match the new neutral look;
+  the About box always shows the version you're actually running.
+
 ## 1.24.5 — 2026-08-20
 - **The amplifier is genuinely louder now — and still clean.** Turning it up past 100 % used to add
   barely any loudness, or start to distort near the top. It now lifts the level well across the whole
