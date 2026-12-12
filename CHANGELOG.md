@@ -1,8 +1,52 @@
-# What's New in FAFI
+# What's New in VIDEOPLAYER
 
 Every release, in plain language — what changed for you. Newest first.
 
 ---
+
+## 1.27.0 — 2026-12-12
+- **The player no longer depends on the Visual C++ runtime installed on your PC.** The setup now
+  brings its own copy. With an outdated system runtime the player could crash right at start.
+- **Switching to RIFE no longer crashes.** On graphics cards with fast half-precision maths (RTX,
+  Radeon) one of RIFE's GPU programs failed to build, and the player carried on anyway and
+  crashed — on RTX cards even at every start, because RIFE is the first-run default there. Fixed.
+  As a safety net, if RIFE ever does take the player down, the next start stays on MEMC, says so
+  on screen, and lets you try RIFE again with E.
+- **RIFE is only picked automatically on dedicated graphics cards.** Built-in laptop graphics
+  can't run it in real time. And with interpolation switched off, RIFE no longer costs any
+  frame rate.
+- **Videos your graphics card can't decode now play anyway.** If hardware decoding keeps failing
+  (seen with some HEVC/H.265 files), the player switches to software decoding and tells you,
+  instead of stopping silently as if the film had ended.
+- **The bottom bar has buttons again:** play/pause, sound, the time, a small interpolation
+  indicator (lit when smoothing is active, “Auto off” when the source doesn't need it),
+  settings and fullscreen.
+- **Keys now show what they did.** I, E, L, K, B, S, V, G, frame steps and screenshots show a
+  short line at the bottom, so a keypress never looks dead.
+- **Single-frame steps hit exactly the next frame.** Shift + ←/→, Shift + , / . and the extra
+  `< >` key on European keyboards all step one frame. Before, steps could randomly repeat or
+  skip a frame, and Shift + , / . shifted the sound instead.
+- **Screenshots (F9) have the right colours**, also with HDR output. Choose their folder under
+  Settings → APP → Screenshots (default: your Pictures folder).
+- **New colour control: Hue**, in the colour tuner next to Warmth.
+- **Your own jump sizes:** choose how far the arrow keys (5–30 s) and PageUp/PageDown
+  (30 s – 5 min) jump, under Settings → APP.
+- **Every keyboard shortcut can be changed or switched off.** Open Help (or Settings → APP →
+  Shortcuts), click a shortcut and press the new key — Backspace removes it, Del restores the
+  default. The card always shows your real keys.
+- **Quitting your way:** “Quick exit” (Settings → APP) closes without asking and without the
+  animation. Ctrl + Q always quits instantly. Enter now toggles fullscreen, like F11.
+- **Easier to find:** the colour tuner and the equalizer now have their own tiles in the menu;
+  a click in the gap between two tiles no longer closes the whole menu; the controls stay up for
+  2 seconds instead of vanishing almost immediately.
+- **Smaller fixes:** a garbled “−0.1 s” label in the subtitle
+  timing options is fixed; two error messages pointed to menu places that no longer exist.
+
+## 1.26.0 — 2026-08-26
+- **The player has a new name: VIDEOPLAYER.** Same app, same author, one plain name that will
+  never clash with anything — on Windows and Android alike. Nothing you set is lost: on first
+  start your settings, your “continue watching” marks and your saved session are carried over
+  automatically from the old location, so the rename is invisible in daily use.
 
 ## 1.25.1 — 2026-08-25
 - **The installer now matches the new neutral look.** It still carried the old scarlet colour
@@ -275,12 +319,12 @@ Every release, in plain language — what changed for you. Newest first.
 - **Chapter list.** MEDIA → *Chapters*: the seek-bar tick marks as a named, tappable list — jump straight to a chapter instead of blind-stepping through them.
 - **Sound fixes.** Loud, wide music (AMVs) distorted badly with *Surround* on — fixed with a proper limiter. Some sound drivers got permanent silence — fixed. And switching Windows' default output (plugging in a USB DAC, connecting Bluetooth) now moves the sound over immediately instead of staying on the old device.
 - **A corrupt spot in a file no longer ends playback.** The decoder now skips damaged packets and carries on at the next clean frame instead of stopping as if the video were over.
-- **Sleep timer.** APP → *Sleep timer* (30/60/90/120 min): FAFI quits cleanly when the time is up — doze off without it playing all night.
+- **Sleep timer.** APP → *Sleep timer* (30/60/90/120 min): VIDEOPLAYER quits cleanly when the time is up — doze off without it playing all night.
 - **Screenshots are clean PNGs now.** F9 saves a PNG of just the picture (your filters and retro look included) — no more seek bar or menus baked into a bulky BMP.
 - **Stats view.** Press **F** twice for a full stats card: resolution, decode path, real video/render rates, audio format and glitch counter, A/V offset — for when you want to know exactly what the player is doing.
-- **Network permission.** The first time a lighting output or Home Assistant wants your network, FAFI asks first — allow or block, once or permanently. A subtle dot in the menu (top right) shows green while FAFI is actually talking to your network, red when it isn't.
+- **Network permission.** The first time a lighting output or Home Assistant wants your network, VIDEOPLAYER asks first — allow or block, once or permanently. A subtle dot in the menu (top right) shows green while VIDEOPLAYER is actually talking to your network, red when it isn't.
 - **Menu polish.** Every tile now has a hover explanation (including the LOOKS page and all AMBIENT sliders — and *Dyn peak* finally explains itself), tiles are the same size on every page, the keyboard-help page lists all the real shortcuts and is translated, and the streaming *Stream login* picker (which browser's login to use for members-only streams) is in the menu too.
-- **Crash reports.** If FAFI ever crashes, it now writes a small `crash_….dmp` file (in `%LOCALAPPDATA%\FAFI`) you can attach to a bug report — crashes stopped being invisible.
+- **Crash reports.** If VIDEOPLAYER ever crashes, it now writes a small `crash_….dmp` file (in `%LOCALAPPDATA%\VIDEOPLAYER`) you can attach to a bug report — crashes stopped being invisible.
 - **Under the hood.** Settings lines longer than 160 characters no longer get corrupted; chapter titles, stream quality and more survive reloads properly.
 
 ## 1.12.0 — 2026-07-24
@@ -288,11 +332,11 @@ Every release, in plain language — what changed for you. Newest first.
 - **Smoother RIFE playback.** Neural interpolation (RIFE) now runs on its own worker thread instead of blocking each frame, so the picture presents smoothly and the menu/seek stay responsive while it works — no more hitching at the network's pace on slower GPUs. The interpolation itself is unchanged; it just no longer stalls everything else.
 - **Razer Chroma lighting.** New *Chroma* toggle in the LIGHTS menu: your Razer keyboard, mouse, mousepad, headset and other Chroma gear now glow in the colour of what's on screen, via Razer Synapse — alongside the existing WLED, OpenRGB and sACN outputs.
 - **Philips Hue lighting.** New *Hue* toggle: your Hue room lights follow the colour of the picture. First time, press the link button on your Hue bridge once when prompted — after that it just works. The bridge is found on your network automatically.
-- **Home Assistant / MQTT (two-way).** New *Home* toggle: FAFI publishes the on-screen colour to your MQTT broker and announces itself to Home Assistant automatically as a light called *FAFI Ambient* — mirror it onto any smart bulbs with an automation. It also adds **control buttons** (Play/Pause, Next, Previous, Mute, Fullscreen) to Home Assistant, so an automation or dashboard can drive FAFI back. Set your broker address (`mqtthost`) in the settings file.
+- **Home Assistant / MQTT (two-way).** New *Home* toggle: VIDEOPLAYER publishes the on-screen colour to your MQTT broker and announces itself to Home Assistant automatically as a light called *VIDEOPLAYER Ambient* — mirror it onto any smart bulbs with an automation. It also adds **control buttons** (Play/Pause, Next, Previous, Mute, Fullscreen) to Home Assistant, so an automation or dashboard can drive VIDEOPLAYER back. Set your broker address (`mqtthost`) in the settings file.
 
 ## 1.11.1 — 2026-07-24
 - **Chapters.** Files that carry chapters (most MKV/MP4) now show small tick marks on the seek bar, and **Ctrl + ← / →** jumps to the previous / next chapter — with the chapter number and title flashed on screen. Works like a disc player: a quick "previous" restarts the current chapter unless you're right at its start.
-- **Match display to the video (Match Hz).** New *Match Hz* toggle (Output menu): when on, FAFI switches your monitor to a multiple of the video's frame rate — e.g. a 23.976 fps film on a 165 Hz screen drops it to 144 Hz — so 24p plays with dead-even pacing instead of the classic 3:2 judder that interpolation otherwise has to hide. Off by default; your original refresh rate is always restored when the video changes or the player closes (even on a crash).
+- **Match display to the video (Match Hz).** New *Match Hz* toggle (Output menu): when on, VIDEOPLAYER switches your monitor to a multiple of the video's frame rate — e.g. a 23.976 fps film on a 165 Hz screen drops it to 144 Hz — so 24p plays with dead-even pacing instead of the classic 3:2 judder that interpolation otherwise has to hide. Off by default; your original refresh rate is always restored when the video changes or the player closes (even on a crash).
 - **No more freeze when quitting mid-load.** Closing the player while a video was still opening could very occasionally leave the window stuck and only killable from Task Manager — fixed. Exit is also cleaner under the hood (no stray crash logged after close), and the build now only loads its libraries from trusted locations.
 - **See what's playing, and time remaining.** The title bar now shows the file name (or the stream's title) instead of just the app name. And clicking the time on the seek bar flips it between *elapsed / total* and *−remaining / total* — your choice is remembered.
 - **The honeycomb menu is fully translated now.** The category headers (Media, Picture, Output, Lights, …) were still showing in English in other languages — they now match the language you picked, like the rest of the menu.
@@ -332,7 +376,7 @@ Every release, in plain language — what changed for you. Newest first.
 - Subtitles now stay correctly inside the picture even with curved screens, retro filters, or a shrunk image.
 
 ## 1.8.x
-- **Update without reinstalling.** FAFI can now update itself in place with a single click — verified for authenticity before it installs.
+- **Update without reinstalling.** VIDEOPLAYER can now update itself in place with a single click — verified for authenticity before it installs.
 - **Jump anywhere instantly**, even in long streams, with smart range-based seeking.
 - **Kaleidoscope** and a fully in-player **Ambient Light** suite: choose which sides glow, tune blur, spread, brightness and colour, and it works alongside every filter and the curved screen.
 - Big, comfortable sliders for fine-tuning, and a tidier, better-grouped menu.
@@ -352,7 +396,7 @@ Every release, in plain language — what changed for you. Newest first.
 
 ## 1.5.x
 - **Full subtitle package:** load your own subtitles, auto-fetch them for online sources, style them your way, and export them (as a track or burned in).
-- **Before/after wipe** to see FAFI's effect live, side by side.
+- **Before/after wipe** to see VIDEOPLAYER's effect live, side by side.
 - **Export** your interpolated and upscaled video, single files or in batch, with optional neural upscaling.
 - More robust playback for online sources and long videos, and the player can always be closed cleanly.
 
@@ -362,9 +406,9 @@ Every release, in plain language — what changed for you. Newest first.
 - Repeat modes, a distraction-free fade-out of the controls, and a clean single-window experience.
 
 ## 1.0 – 1.1
-- The first public FAFI: **real-time frame interpolation** for buttery-smooth motion, with a modern, GPU-accelerated player.
+- The first public VIDEOPLAYER: **real-time frame interpolation** for buttery-smooth motion, with a modern, GPU-accelerated player.
 - Picture controls (brightness, contrast, saturation, sharpness, warmth), volume and audio options, fullscreen, and picture-in-picture.
 
 ---
 
-*Questions or ideas? You're always welcome to reach out — FAFI keeps getting better because of feedback like yours.*
+*Questions or ideas? You're always welcome to reach out — VIDEOPLAYER keeps getting better because of feedback like yours.*

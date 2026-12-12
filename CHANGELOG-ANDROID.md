@@ -1,4 +1,4 @@
-# What's New in FAFI for Android
+# What's New in VIDEOPLAYER for Android
 
 Every release, in plain language — what changed for you. Newest first.
 
@@ -8,6 +8,10 @@ built in the time that is left over. It does real work, and it will have rough e
 The Windows player keeps its own list in [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
+
+## 1.26.0 — 2026-08-26
+- **New name: VIDEOPLAYER.** The Android app now shares the plain, unmistakable name the whole
+  project carries. It installs as an update — your library, recents and settings stay put.
 
 ## 1.24.5 — 2026-08-20
 - **The amplifier is genuinely louder now — and still clean.** The same fix as the Windows player:
@@ -43,7 +47,7 @@ The Windows player keeps its own list in [`CHANGELOG.md`](CHANGELOG.md).
   colour artefacts and less smear around moving objects, so animation and fast scenes look tidier.
 
 ## 1.23.0 — 2026-08-15
-- **Subtitles work.** Plainly: with FAFI processing switched on, they never appeared at all — neither
+- **Subtitles work.** Plainly: with VIDEOPLAYER processing switched on, they never appeared at all — neither
   the ones built into a film nor a subtitle file sitting next to it. Both work now: the tracks inside
   the file are found and listed with their language, a matching file beside the video is picked up
   automatically, and there is finally a button in the bar to switch between them or turn them off.
@@ -95,7 +99,7 @@ The Windows player keeps its own list in [`CHANGELOG.md`](CHANGELOG.md).
   upscaling baked in, exactly as you see it. The original is never re-encoded and the sound is
   copied across untouched. It survives you leaving the app, shows its progress in a notification,
   and can be stopped there; whatever was written stays playable. *Settings → Export video*, and the
-  file lands in `Movies/FAFI`.
+  file lands in `Movies/VIDEOPLAYER`.
 - **The output rate is a real limit now.** Setting it below the frame rate of the film used to do
   nothing at all — it only ever capped what the player *added*. Pull it down now and fewer frames
   are shown, which is what you wanted when you pulled it down: less heat, more battery. The film
@@ -108,20 +112,20 @@ The Windows player keeps its own list in [`CHANGELOG.md`](CHANGELOG.md).
   already has and no intermediate frames are made at all. Give it a film that already has more
   pixels than the screen and the upscaler stays out of it. And a single hiccup in a stream — one
   long gap between frames — no longer convinces the player that the whole film just got slower.
-- **Subtitles from a file next to the film.** With FAFI's own engine running there were none at all,
+- **Subtitles from a file next to the film.** With VIDEOPLAYER's own engine running there were none at all,
   because that engine only ever decoded picture and sound. `.srt`, `.vtt` and `.ass` files sitting
   beside the video are now read and shown. This needs one thing from you first: *Settings → Share
   folder*. Android does not let an app look into a folder otherwise — and the same permission is
   what makes playing straight through a folder work, which quietly did nothing until now.
 
-## 1.16.0 — 2026-08-05 — it looks like FAFI now, and the picture sits where it should
+## 1.16.0 — 2026-08-05 — it looks like VIDEOPLAYER now, and the picture sits where it should
 
-- **The picture no longer clings to the top of the screen.** With FAFI's own engine running, the
+- **The picture no longer clings to the top of the screen.** With VIDEOPLAYER's own engine running, the
   video could end up squeezed into a band across the top with black everywhere else. The renderer
   was drawing it correctly all along — the surface it was drawn onto had kept the wrong height, and
   the system quietly squashed the result to a quarter. Fixed, and it cannot come back the same way:
   the two halves that disagreed now read the same value.
-- **It wears FAFI's face.** The same near-black red ground as the desktop player, the same typeface,
+- **It wears VIDEOPLAYER's face.** The same near-black red ground as the desktop player, the same typeface,
   and the same accent colours — sixteen of them, from Crimson through the whole spectrum to *Ice*,
   the colour-free one with the most contrast. The spread is deliberate: red, green and blue colour
   blindness each keep a shade they can tell apart. *Settings → Colour.*
@@ -150,9 +154,9 @@ The Windows player keeps its own list in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## 1.15.0 — 2026-08-05 — the first Android release
 
-**FAFI's smooth motion and its picture treatment now run on a phone.** Not a remote control for
+**VIDEOPLAYER's smooth motion and its picture treatment now run on a phone.** Not a remote control for
 the desktop player, not a skin over the system player — the same interpolation and the same
-upscaling that make FAFI what it is, doing their work on the handset, on your own files, with no
+upscaling that make VIDEOPLAYER what it is, doing their work on the handset, on your own files, with no
 account, no ads and nothing leaving the device.
 
 This is a **first release**, and it is a small app on purpose: it plays your own video and music
@@ -163,15 +167,15 @@ The honest list of what is missing is at the bottom — please read it before yo
 
 - **Plays your own files, with two engines.** The everyday engine is the phone's own — fast to
   start, gentle on the battery, and it handles embedded subtitles, multiple sound tracks and the
-  notification controls. Alongside it sits **FAFI's own engine**, which is where the interpolation,
-  the upscaling and the screen looks live. It is **off until you switch it on** (*Picture → FAFI
-  processing*), because it asks a lot more of the phone. Flip it on and FAFI takes over the
+  notification controls. Alongside it sits **VIDEOPLAYER's own engine**, which is where the interpolation,
+  the upscaling and the screen looks live. It is **off until you switch it on** (*Picture → VIDEOPLAYER
+  processing*), because it asks a lot more of the phone. Flip it on and VIDEOPLAYER takes over the
   picture; if anything at all goes wrong with a file, the app quietly hands that file back to the
   ordinary engine and keeps playing instead of stopping.
 - **Smooth motion, on a phone.** The motion interpolation from the desktop player runs here in
   full: it looks at each pair of frames, works out how everything in the picture moved, and paints
   the frames in between. A 24 fps film stops stepping and starts flowing, as fast as your screen
-  can refresh. This is the thing FAFI exists for, and it is the thing most people assume a phone
+  can refresh. This is the thing VIDEOPLAYER exists for, and it is the thing most people assume a phone
   cannot do.
 - **Anime4K upscaling.** Line art and animation drawn for a small window get their edges pushed
   back together instead of blown up soft. It only engages when the picture is actually being
@@ -199,11 +203,11 @@ The honest list of what is missing is at the bottom — please read it before yo
   entry with a **still from the film itself** and the time you stopped at. Tap it and it resumes
   there. Swipe an entry away to forget it, or clear the lot in one go. Files that have since been
   moved or deleted are shown greyed out rather than failing silently when you tap them.
-- **The rest of the folder plays next.** Open one file and FAFI quietly finds its neighbours and
+- **The rest of the folder plays next.** Open one file and VIDEOPLAYER quietly finds its neighbours and
   queues them up, so an evening of episodes or an album plays through without you touching the
   phone again. **Repeat** does nothing, one title, or the whole queue. A file that is broken or
   half-downloaded gets skipped with a note rather than ending the evening — and if three in a row
-  fail, FAFI stops and tells you, instead of racing to the end of the folder. **Shuffle** throws the
+  fail, VIDEOPLAYER stops and tells you, instead of racing to the end of the folder. **Shuffle** throws the
   order out; switch it off and the folder goes back to the order it had, from wherever you are.
 - **A sleep timer that knows about episodes.** Fifteen minutes to an hour and a half — or simply
   *end of title*, which is what you actually mean at midnight. The row counts down while it runs,
@@ -212,7 +216,7 @@ The honest list of what is missing is at the bottom — please read it before yo
   clip stays portrait, a widescreen film goes landscape), or lock it flat to portrait or landscape.
   The *follow the phone* setting deliberately ignores the system rotation lock, so you can keep
   your home screen locked and still turn a film.
-- **It looks like FAFI, not like a stock Android app.** The same near-black red ground, the same
+- **It looks like VIDEOPLAYER, not like a stock Android app.** The same near-black red ground, the same
   typeface and the same **fifteen accent colours** as the desktop player — from Deep Scarlet
   through the whole spectrum to *Ice*, the colour-free one with the most contrast. The spread is
   deliberate: red, green and blue colour blindness each keep a shade they can tell apart. Settings
@@ -230,7 +234,7 @@ The honest list of what is missing is at the bottom — please read it before yo
 
 ### What it costs
 
-Switching FAFI's own engine on means the phone is doing real work on every single frame, and it
+Switching VIDEOPLAYER's own engine on means the phone is doing real work on every single frame, and it
 asks the screen for its highest refresh rate while it plays. Expect the handset to get warm and
 the battery to go down noticeably faster than with ordinary playback. That is the trade, and it is
 why the switch starts in the off position. On a long flight, leave it off.
@@ -239,21 +243,21 @@ why the switch starts in the off position. On a long flight, leave it off.
 
 Said plainly, because you should know before you download it:
 
-- **No subtitles when FAFI's own engine is running.** Embedded subtitles work fine on the everyday
-  engine, but the moment you switch the FAFI picture processing on, they are gone. Subtitle files
+- **No subtitles when VIDEOPLAYER's own engine is running.** Embedded subtitles work fine on the everyday
+  engine, but the moment you switch the VIDEOPLAYER picture processing on, they are gone. Subtitle files
   you supply yourself (`.srt`, `.ass`) are not supported on either engine yet, and there are no
   size, position or timing controls.
-- **No sound-track picker when FAFI's own engine is running.** Dual-language files play their
+- **No sound-track picker when VIDEOPLAYER's own engine is running.** Dual-language files play their
   first track. Switch the processing off and the picker comes back.
 - **No streaming of any kind.** No web links, no network shares, no online sources — the app plays
   files that are on the device, and nothing else. This is a deliberate consequence of shipping
   without an internet permission, and it is not coming back later as a surprise.
 - **Tested on exactly one phone.** One handset, one graphics chip, one screen. It is worked
   through carefully on that device — and that is a sample of one. On other hardware it may behave
-  differently, look wrong, or refuse the FAFI engine entirely (in which case it falls back to
+  differently, look wrong, or refuse the VIDEOPLAYER engine entirely (in which case it falls back to
   ordinary playback rather than failing). Treat this release as an invitation to tell me what
   happened on yours.
-- **The sleep timer ends if you swipe the app away.** Send FAFI to the background and the timer
+- **The sleep timer ends if you swipe the app away.** Send VIDEOPLAYER to the background and the timer
   keeps running, which is the case it is for. Swipe the app out of the recent-apps list while music
   carries on and the timer goes with it, and the music does not stop by itself.
 - **Also not here yet:** playback speed, the equaliser and the rest of the sound suite,

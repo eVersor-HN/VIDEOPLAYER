@@ -1,6 +1,6 @@
-# FAFI — Menu map
+# VIDEOPLAYER — Menu map
 
-Everything in FAFI lives in **one right-click menu** — right-click anywhere on the video
+Everything in VIDEOPLAYER lives in **one right-click menu** — right-click anywhere on the video
 (or the window) to open it. Letters in `(brackets)` are keyboard shortcuts that do the same
 thing without opening the menu.
 

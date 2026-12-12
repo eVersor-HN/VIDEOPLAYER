@@ -1,16 +1,16 @@
-# FindAFrameInterpolation (FAFI)
+# VIDEOPLAYER
 
 *Free, offline-first Windows video player with real-time motion interpolation (MEMC + neural RIFE)
 and a reactive music visualiser. No ads, no account, no telemetry — and no features that lock out
 when you're offline.*
 
-**FAFI** turns choppy video into **liquid-smooth motion, in real time.** Aim it at **your own
+**VIDEOPLAYER** turns choppy video into **liquid-smooth motion, in real time.** Aim it at **your own
 files**, hit play, and 24 / 30 / 60 fps footage flows as fast as your screen can refresh — no ads,
 no account, no telemetry, nothing leaving your machine, and **no features that switch themselves off
 after you've been offline.** Two engines pull it off: **MEMC** (fast,
 always ready) and the optional neural **RIFE** (slower, but razor-clean). Feed it **music instead**
 and it flips into a full-screen **reactive light show** that moves to every beat. Web streaming
-rides along as a bonus — but the heart of FAFI is your own offline library. Runs fully on the GPU,
+rides along as a bonus — but the heart of VIDEOPLAYER is your own offline library. Runs fully on the GPU,
 so it stays light.
 
 > **Closed-source, proprietary application.** Free to use (including commercially) and to
@@ -24,22 +24,22 @@ so it stays light.
 
 ## Local first, private by design
 
-FAFI is built first and foremost as an **offline player for your own video files** — that is
+VIDEOPLAYER is built first and foremost as an **offline player for your own video files** — that is
 the core, and it works with the network cable pulled. Everything around network streaming
 (online video URLs, automatic subtitles) is a **convenience extra on top**, not what the player
 is about.
 
 - **No ads. No account. No subscription.** Install it, open a video, done.
-- **Never expires, never locks out.** Unlike some players, FAFI **never disables features after a
+- **Never expires, never locks out.** Unlike some players, VIDEOPLAYER **never disables features after a
   stretch offline** — there is no licence check, no online activation, no *"you've been offline too
   long."* Every capability stays unlocked forever, whether you're connected or not.
-- **No telemetry, no phone-home:** FAFI sends nothing anywhere. The only network activity
+- **No telemetry, no phone-home:** VIDEOPLAYER sends nothing anywhere. The only network activity
   that ever happens is the one **you** explicitly trigger — opening a stream URL or its
   subtitles, or clicking **Check for updates** in the menu (a one-off request to GitHub —
-  never automatic, never on startup). Play local files and FAFI is 100% offline.
-- Transparency note: when you open a streaming URL, FAFI keeps a small local session cookie in
-  `%LOCALAPPDATA%\FAFI\cookies.txt` so playback keeps working. It stays on your machine and is
-  used for that streaming source only, nowhere else. Delete that file (or set `FAFI_YTDLP_BROWSER=0`) to opt out.
+  never automatic, never on startup). Play local files and VIDEOPLAYER is 100% offline.
+- Transparency note: when you open a streaming URL, VIDEOPLAYER keeps a small local session cookie in
+  `%LOCALAPPDATA%\VIDEOPLAYER\cookies.txt` so playback keeps working. It stays on your machine and is
+  used for that streaming source only, nowhere else. Delete that file (or set `VIDEOPLAYER_YTDLP_BROWSER=0`) to opt out.
 
 ---
 
@@ -48,7 +48,7 @@ is about.
 Author and copyright holder: **© 2026 Marco Aurelio Fattizzo**
 ([@eVersor-HN](https://github.com/eVersor-HN)).
 
-The canonical repository is **https://github.com/eVersor-HN/FindAFrameInterpolation**.
+The canonical repository is **https://github.com/eVersor-HN/VIDEOPLAYER**.
 
 Official binaries are published **only** on that repository's Releases page. Builds obtained from
 any other source are not authorised, are not covered by the checksums below, and must be treated
@@ -58,30 +58,30 @@ as untrusted.
 
 ## Download & install
 
-1. Open the [**Releases**](https://github.com/eVersor-HN/FindAFrameInterpolation/releases) page
-   and download **`FAFI-Setup.exe`** from the latest release.
+1. Open the [**Releases**](https://github.com/eVersor-HN/VIDEOPLAYER/releases) page
+   and download **`VIDEOPLAYER-Setup.exe`** from the latest release.
 2. **Verify it is the genuine original** (see below) before running it.
-3. Run `FAFI-Setup.exe`. It installs FAFI **per-user** to
-   `%LOCALAPPDATA%\Programs\FAFI-Player` (no administrator rights), adds Start-menu / Desktop
+3. Run `VIDEOPLAYER-Setup.exe`. It installs VIDEOPLAYER **per-user** to
+   `%LOCALAPPDATA%\Programs\VIDEOPLAYER-Player` (no administrator rights), adds Start-menu / Desktop
    shortcuts and an entry under *Apps & Features* for clean uninstalling.
 
 There is nothing else to install — the player ships with everything it needs.
 
 > 📱 **On a phone?** The same release also carries an **Android APK** — an **experimental**
-> side project, not a finished product. See [FAFI for Android](#-fafi-for-android) below.
+> side project, not a finished product. See [VIDEOPLAYER for Android](#-videoplayer-for-android) below.
 
 ### Updating
 
-FAFI checks for a new version **only when you ask** (right-click → *Check for updates* — never in
-the background, never on startup). When one is available, **one click updates in place**: FAFI
+VIDEOPLAYER checks for a new version **only when you ask** (Settings → APP → *Updates* — never in
+the background, never on startup). When one is available, **one click updates in place**: VIDEOPLAYER
 downloads the setup, verifies its checksum, replaces the running player and restarts it — **you
 never have to uninstall the old version first.** Prefer to do it by hand? Just run the new
-`FAFI-Setup.exe` over your existing install and it updates cleanly, keeping your settings and
+`VIDEOPLAYER-Setup.exe` over your existing install and it updates cleanly, keeping your settings and
 shortcuts.
 
 ---
 
-## 📱 FAFI for Android
+## 📱 VIDEOPLAYER for Android
 
 > ### ⚠️ This one is experimental
 >
@@ -94,10 +94,10 @@ shortcuts.
 > than have you find out.
 
 **The same player, on a phone — and the interpolation really runs there.** Not a remote control
-for the desktop version and not a skin over the system player: FAFI's own motion interpolation,
+for the desktop version and not a skin over the system player: VIDEOPLAYER's own motion interpolation,
 its Anime4K upscaling and its screen looks do their work on the handset, on your own files.
 
-- **Comes as an APK you install yourself** — from the same [Releases](https://github.com/eVersor-HN/FindAFrameInterpolation/releases)
+- **Comes as an APK you install yourself** — from the same [Releases](https://github.com/eVersor-HN/VIDEOPLAYER/releases)
   page as the Windows build. **It is not in any app store**, so your phone will ask you to allow
   installing from this source once. Verify its checksum first (see below).
 - **Android 10 or newer**, **64-bit ARM only** (`arm64-v8a`) — that is every phone from roughly
@@ -117,7 +117,7 @@ its Anime4K upscaling and its screen looks do their work on the handset, on your
   and has fullscreen, gestures, Picture-in-Picture, background audio with notification
   controls, a history with thumbnails and resume, folder queues, and — new and untested by
   anyone but me — export and subtitles from a file next to the video. Still missing on the
-  FAFI path: subtitle tracks stored **inside** the file, and sound-track selection.
+  VIDEOPLAYER path: subtitle tracks stored **inside** the file, and sound-track selection.
   The full and honest list is in
   [**`CHANGELOG-ANDROID.md`**](CHANGELOG-ANDROID.md) — please read it before installing.
 
@@ -132,18 +132,18 @@ under the LGPL or GPL; decoding is done by the phone's own media stack.
 Every official release publishes the **SHA-256 checksum** of each downloadable file. Comparing
 the checksum of your download against the published value proves the file is the **unmodified
 original** and was not tampered with. (The same repository address and this verification hint
-are shown inside the Windows app under **right-click → About FAFI**.)
+are shown inside the Windows app under **Settings (Esc) → APP → About**.)
 
-**Windows — v1.25.1 — `FAFI-Setup.exe`:**
-
-```
-d60d4598da10ab792750656d24d66de19247ed6f0537694cc01440bdceb7c838
-```
-
-**Android — v1.24.5 — `FAFI.apk`:**
+**Windows — v1.27.0 — `VIDEOPLAYER-Setup.exe`:**
 
 ```
-edc6e50b841888c67c5be349a18337d785174e23a9c57e1b8cd76e31516fef73
+cf378686dd46c424ed461e7cd7d22784fc6f5443647c39d506cfcb07b92c0c0e
+```
+
+**Android — v1.26.0 — `VIDEOPLAYER.apk`:**
+
+```
+20c8a1c45457436c320440586ddb751722dc7b629c307695d4ee9d2e8639cbc1
 ```
 
 The authoritative value for each release is in that release's notes and in its
@@ -152,18 +152,18 @@ The authoritative value for each release is in that release's notes and in its
 **Check it on Windows:**
 
 ```powershell
-Get-FileHash .\FAFI-Setup.exe -Algorithm SHA256
-Get-FileHash .\FAFI.apk       -Algorithm SHA256
+Get-FileHash .\VIDEOPLAYER-Setup.exe -Algorithm SHA256
+Get-FileHash .\VIDEOPLAYER.apk       -Algorithm SHA256
 ```
 
 **Check the APK on a phone or on Linux/macOS:**
 
 ```
-sha256sum FAFI.apk
+sha256sum VIDEOPLAYER.apk
 ```
 
 The printed hash must match the value above (case-insensitive). If it does **not** match, do
-**not** run or install the file — it is not the genuine FAFI build.
+**not** run or install the file — it is not the genuine VIDEOPLAYER build.
 
 ---
 
@@ -175,10 +175,10 @@ The printed hash must match the value above (case-insensitive). If it does **not
   modern GPU) and **RIFE** (neural, razor-clean on hard motion). RIFE **works out of the box** — the
   recommended model is built in (see [RIFE engine](#enabling-the-rife-engine-optional)).
 - **A/B compare (`V`)** — a draggable before/after wipe: the plain original on the left, the full
-  FAFI treatment on the right. See the difference live.
+  VIDEOPLAYER treatment on the right. See the difference live.
 
 ### Music mode — the room is the show
-Feed FAFI an audio file and it stops pretending to be a video player and becomes a **reactive
+Feed VIDEOPLAYER an audio file and it stops pretending to be a video player and becomes a **reactive
 visualiser**: full-screen, edge to edge, running at your monitor's refresh, moving to every beat,
 drop and breath of the track.
 
@@ -187,7 +187,7 @@ drop and breath of the track.
   them reacts hard and on the beat — no lazy "it wiggles a bit if you squint" filler.
 - **Hide the controls and it's just you, the track, and the light** — nothing on screen but the show.
 - **Still a player.** Open a file, paste a URL, or drag a video onto the window at any moment and
-  FAFI snaps straight back to picture.
+  VIDEOPLAYER snaps straight back to picture.
 
 ### Picture
 - **HDR playback** — HDR10 / HLG sources are tone-mapped to SDR so bright highlights keep their
@@ -199,10 +199,10 @@ drop and breath of the track.
   now displays at its true shape without you touching a thing. And when you *want* control, an
   **Aspect ratio** switch offers fit, crop-to-fill (lose the black bars) or stretch.
 - **Sideways phone videos play upright** — clips recorded in portrait carry rotation metadata,
-  and FAFI honours it automatically: pixel-exact, on the GPU, nothing to configure.
+  and VIDEOPLAYER honours it automatically: pixel-exact, on the GPU, nothing to configure.
 - **Smart picture** — auto-tunes sharpness and colour from the content itself, so most videos look
   right without touching a slider.
-- **Image filters (`C`)** — brightness, contrast, saturation, sharpness, colour temperature and
+- **Image filters (`C`)** — brightness, contrast, saturation, sharpness, colour temperature, hue and
   black point, with presets.
 - **Display filters** — optional retro / creative looks over the picture, each with adjustable
   strength: **CRT**, **Aperture Grille**, **Aperture Pure**, **LCD/TFT**, **NTSC**, **35 mm film**,
@@ -252,7 +252,7 @@ drop and breath of the track.
   ProRes, DNxHD, …) across all common containers (MP4, MKV, WebM, AVI, MOV, TS, FLV, …), decoded on
   your GPU where possible and in software otherwise — so even AV1 on an older card just plays,
   nothing is left unplayable. Music files (MP3, FLAC, Opus, M4A, WAV, OGG, …) open **instantly** into music mode.
-- **View images too** — drop a **PNG, JPG, WebP, BMP or TIFF** onto the window and FAFI shows the
+- **View images too** — drop a **PNG, JPG, WebP, BMP or TIFF** onto the window and VIDEOPLAYER shows the
   still picture, with the same zoom and aspect controls as video.
 - **Smooth network streaming** — paste a web video link and it just plays: **downloads while
   it plays** (full quality with local-file smoothness), live streams start instantly, drop-outs
@@ -288,12 +288,16 @@ drop and breath of the track.
 - **Real couch input** — media keyboards, Bluetooth remotes and headset buttons just work
   (play/pause, next/previous, volume). `0`–`9` jumps to 0–90%, `Shift+←/→` steps a single frame,
   and a **sleep timer** (30–120 min) quits the player cleanly when you've long stopped watching.
+- **Your keys, your way** — every keyboard shortcut can be changed or switched off: open Help (or
+  Settings → APP → Shortcuts), click a shortcut, press the new key. Jump sizes for the arrow keys
+  and PageUp/PageDown are adjustable, `Ctrl+Q` quits instantly, and *Quick exit* skips the
+  "really quit?" question and the farewell animation.
 - **"Are you still watching?"** — fall asleep mid-film and the player notices. After the time you
   choose without a single key, click or remote press, it **pauses** so you miss nothing and asks. If
   nobody answers it can stay paused, quit, or **send the PC to sleep / shut it down** — your call.
 - **Chapters** — tick marks on the seekbar, hotkeys to jump, and a named chapter list in the menu.
 - **Screenshot (`F9`)** — a clean **PNG** of just the picture, your filters and looks included —
-  no seekbar or menus baked in.
+  no seekbar or menus baked in, correct colours even with HDR output, saved to a folder you choose.
 - **Stats view** — tap `F` twice for a live card: resolution, decode path, true rates, audio
   format, glitch counter, A/V offset.
 - **Your room lights follow the film** — drive **WLED** LED strips, **OpenRGB** hardware (Corsair,
@@ -314,11 +318,11 @@ drop and breath of the track.
 
 ## The RIFE engine
 
-FAFI plays on its **MEMC** engine out of the box. The neural **RIFE** engine — higher quality on
+VIDEOPLAYER plays on its **MEMC** engine out of the box. The neural **RIFE** engine — higher quality on
 hard motion — is built in as well: **press `E`**. It is ready the moment you switch, fully offline,
 with nothing to download and nothing to configure. A short on-screen note confirms it is running.
 
-**It chooses for you.** On a fast modern GPU FAFI selects RIFE automatically, because it runs in
+**It chooses for you.** On a fast modern GPU VIDEOPLAYER selects RIFE automatically, because it runs in
 real time there; on older cards it stays on MEMC. Your own `E` choice overrides that and is
 remembered from then on.
 
@@ -337,7 +341,7 @@ responsibility (see [`DISCLAIMER.md`](DISCLAIMER.md)).
 **Android app:**
 
 - **Android 10** or newer, **64-bit ARM** (`arm64-v8a`) only. Experimental — see above.
-- A phone with **Vulkan** support for the FAFI picture path — every 64-bit device of that
+- A phone with **Vulkan** support for the VIDEOPLAYER picture path — every 64-bit device of that
   vintage has it. If yours doesn't get along with it, the app falls back to ordinary playback
   instead of failing.
 - Installed by hand from the APK; not distributed through any app store.
@@ -349,7 +353,7 @@ Closed source does not mean undisclosed behaviour. The boundaries you are entitl
 **Network behaviour.** The Windows player makes no connection on its own. Every request is one you
 trigger: opening a stream URL, fetching subtitles for it, or choosing *Check for updates* — never
 automatic, never at startup. When you open a stream, a session cookie is stored locally under
-`%LOCALAPPDATA%\FAFI\cookies.txt` so playback keeps working; it stays on your machine and applies
+`%LOCALAPPDATA%\VIDEOPLAYER\cookies.txt` so playback keeps working; it stays on your machine and applies
 to that source only. Delete the file to opt out. With local files, the player is fully offline.
 
 **Android permissions.** The app does not request `android.permission.INTERNET`. The operating
@@ -375,7 +379,7 @@ distribution.
 
 ## License (summary)
 
-FAFI is **proprietary, closed-source** software under the **FindAFrameInterpolation License**
+VIDEOPLAYER is **proprietary, closed-source** software under the **VIDEOPLAYER License**
 (full text in [`LICENSE`](LICENSE)):
 
 - ✅ **Use** it for any purpose, **including commercially** (companies may use it).

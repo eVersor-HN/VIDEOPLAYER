@@ -1,8 +1,8 @@
 # Disclaimer
 
-**FindAFrameInterpolation ("FAFI", the "Software")**
+**VIDEOPLAYER ("VIDEOPLAYER", the "Software")**
 Copyright © 2026 **Marco Aurelio Fattizzo** ([@eVersor-HN](https://github.com/eVersor-HN)).
-All rights reserved. Distributed under the **FindAFrameInterpolation License** (see
+All rights reserved. Distributed under the **VIDEOPLAYER License** (see
 [`LICENSE`](LICENSE)). This disclaimer is part of, and supplements, that license; it does not
 grant any rights.
 
@@ -32,7 +32,7 @@ cannot be limited by law (e.g. for intent or gross negligence, or for injury to 
 ## Authenticity
 
 Only builds obtained from the official repository
-**https://github.com/eVersor-HN/FindAFrameInterpolation** and matching the **SHA-256 checksum**
+**https://github.com/eVersor-HN/VIDEOPLAYER** and matching the **SHA-256 checksum**
 published in the corresponding release are genuine. Verify the checksum before running the
 installer (see [`README`](README.md)). The author accepts **no responsibility** for modified,
 repackaged, re-hosted or otherwise altered copies obtained from any other source.

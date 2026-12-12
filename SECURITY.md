@@ -1,6 +1,6 @@
 # Security Policy
 
-FindAFrameInterpolation (FAFI) is closed-source, proprietary software published by
+VIDEOPLAYER is closed-source, proprietary software published by
 **eVersor-HN**. This document states how to report a security problem, what is in scope, and
 what you can expect in return.
 
@@ -23,7 +23,7 @@ version from the canonical repository.
 
 Use **GitHub private vulnerability reporting** on the canonical repository:
 
-**https://github.com/eVersor-HN/FindAFrameInterpolation/security/advisories/new**
+**https://github.com/eVersor-HN/VIDEOPLAYER/security/advisories/new**
 
 This keeps the report private until a fix is published.
 
@@ -47,7 +47,7 @@ required to contain such material to be taken seriously.
 
 ## What to expect
 
-FAFI is maintained by one person. Handling is best-effort, without a service-level guarantee:
+VIDEOPLAYER is maintained by one person. Handling is best-effort, without a service-level guarantee:
 
 - **Acknowledgement:** within a few days.
 - **Assessment:** you will be told whether the issue is accepted, and roughly what happens next.
@@ -71,7 +71,7 @@ There is **no bug bounty**. Nothing is paid for reports.
 
 - Findings that require a modified build, a debugger-attached process, or an altered installation
 - Issues in components you supply yourself (external export or URL-resolving tools)
-- Issues in third-party libraries, unless FAFI's use of them is what creates the exposure —
+- Issues in third-party libraries, unless VIDEOPLAYER's use of them is what creates the exposure —
   report those upstream
 - Missing hardening that has no demonstrated impact
 - Reports produced solely by an automated scanner, without a working reproduction
@@ -86,7 +86,7 @@ download against the value in the corresponding release before running or instal
 Official binaries exist **only** on the Releases page of the canonical repository. A build from
 any other source is not authorised and is not covered by these checksums.
 
-If you encounter a build distributed as FAFI whose checksum does not match any published release,
+If you encounter a build distributed as VIDEOPLAYER whose checksum does not match any published release,
 report it through the private channel above. Do not run it.
 
 ---
