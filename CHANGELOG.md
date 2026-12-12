@@ -4,6 +4,25 @@ Every release, in plain language — what changed for you. Newest first.
 
 ---
 
+## 1.28.0 — 2026-12-12
+- **Sharp, correctly sized on high-resolution screens.** Bar, menus and dialogs now follow the
+  Windows display scaling of the monitor the window is on (also when you move it to another one).
+  *Settings → APP → UI size* sets it by hand (100–200 %).
+- **Quick settings.** A new button in the video bar (or the Tab key) opens a small panel with the
+  switches you reach for while watching: interpolation, engine, audio track, subtitles, upscaling,
+  speed and repeat — one click each, without opening the big menu.
+- **Tooltips.** Rest the mouse on a button of the video bar or the title bar and it tells you what it
+  does and which key does the same (your own key, if you changed it).
+- **Welcome card.** On the first start (and once after this update) a short card shows the controls
+  you cannot see on screen: Tab, Esc, F1, the mouse wheel. **F1** now opens the help.
+- **All new texts are translated** into all 12 languages (on-screen messages, shortcut list, new
+  menu tiles).
+- **One look for every dialog and panel.** Quit, About, History, Export, the equalizer and the
+  read-outs no longer mix rounded and square boxes.
+- The time no longer reads "0:22 / 0:12" after a video has ended.
+- RIFE no longer prints a scary shader error into the log at every start.
+- The text progress bars show their block characters again instead of garbled symbols.
+
 ## 1.27.0 — 2026-12-12
 - **The player no longer depends on the Visual C++ runtime installed on your PC.** The setup now
   brings its own copy. With an outdated system runtime the player could crash right at start.

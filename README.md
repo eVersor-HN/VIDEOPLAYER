@@ -134,10 +134,10 @@ the checksum of your download against the published value proves the file is the
 original** and was not tampered with. (The same repository address and this verification hint
 are shown inside the Windows app under **Settings (Esc) → APP → About**.)
 
-**Windows — v1.27.0 — `VIDEOPLAYER-Setup.exe`:**
+**Windows — v1.28.0 — `VIDEOPLAYER-Setup.exe`:**
 
 ```
-cf378686dd46c424ed461e7cd7d22784fc6f5443647c39d506cfcb07b92c0c0e
+c8d8a38391e30fcfe3bb25cb8c634e5782925e4010efe4efaa52b2ef113e4de0
 ```
 
 **Android — v1.26.0 — `VIDEOPLAYER.apk`:**
@@ -292,6 +292,11 @@ drop and breath of the track.
   Settings → APP → Shortcuts), click a shortcut, press the new key. Jump sizes for the arrow keys
   and PageUp/PageDown are adjustable, `Ctrl+Q` quits instantly, and *Quick exit* skips the
   "really quit?" question and the farewell animation.
+- **Quick settings** — the small slider button in the video bar (or `Tab`) opens the switches you
+  reach for while watching: interpolation, engine, audio track, subtitles, upscaling, speed and
+  repeat, one click each. Buttons explain themselves on hover, with their current key.
+- **Sharp on every screen** — bar, menus and dialogs follow the Windows display scaling of the
+  monitor the window is on; *Settings → APP → UI size* sets it by hand (100–200 %).
 - **"Are you still watching?"** — fall asleep mid-film and the player notices. After the time you
   choose without a single key, click or remote press, it **pauses** so you miss nothing and asks. If
   nobody answers it can stay paused, quit, or **send the PC to sleep / shut it down** — your call.
