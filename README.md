@@ -101,7 +101,7 @@ The hash must match. Reference: release notes and SHA256SUMS.txt. The repository
 
 ## Privacy
 
-- Network (Windows): no connection on its own. Connections only on user action: opening a stream URL, fetching its subtitles, Check for updates. Lighting outputs and Home Assistant ask for permission on first network use. A status dot in the menu shows active network use.
+- Network (Windows): connections on user action: opening a stream URL, fetching its subtitles, Check for updates. If a standalone `yt-dlp` is installed, the player runs its self-update (`yt-dlp -U`, GitHub) at most once per 24 h; `VIDEOPLAYER_NO_YTDLP_UPDATE=1` disables it. Lighting outputs and Home Assistant ask for permission on first network use. A status dot in the menu shows active network use.
 - Network (Android): the app does not request `android.permission.INTERNET` and cannot open connections. `ACCESS_NETWORK_STATE` is requested by the playback library and only reports whether a connection exists.
 - Storage (Windows): settings, history and crash dumps in `%LOCALAPPDATA%\VIDEOPLAYER`. Opening a stream stores a session cookie in `%LOCALAPPDATA%\VIDEOPLAYER\cookies.txt`; delete the file or set `VIDEOPLAYER_YTDLP_BROWSER=0` to disable it.
 - No account, no telemetry, no licence check, no online activation. All functions work offline.
