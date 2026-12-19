@@ -88,6 +88,9 @@ The hash must match. Reference: release notes and SHA256SUMS.txt. The repository
 - Backup and restore of settings and models as one `.zip`.
 
 ### Android
+
+Development of the Android version is paused. Version 1.26.0 is the current Android build; no new Android builds are planned at the moment.
+
 - Motion interpolation, Anime4K upscaling and screen looks on the phone, for local files.
 - Fullscreen, gestures, picture-in-picture, background audio with notification controls.
 - History with thumbnails and resume, folder queues, export, external subtitle files.
