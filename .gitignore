@@ -1,0 +1,8 @@
+.claude/
+CLAUDE.md
+AGENTS.md
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env

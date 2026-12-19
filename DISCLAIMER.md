@@ -50,7 +50,7 @@ repackaged, re-hosted or otherwise altered copies obtained from any other source
   makes no representations about them.
 - The optional **RIFE** neural engine uses a model. The recommended one (`rife-v4.22-lite`, MIT) is
   **bundled** (embedded in the app); any other model is an optional download (see
-  [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)) and subject to its own license — your
+  [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)) and subject to its own license — your
   responsibility.
 
 ## Third-party components
@@ -60,7 +60,7 @@ libass/ISC, FreeType/FTL, HarfBuzz/MIT, FriBidi/LGPL-2.1, ncnn/BSD-3, Quantico f
 RIFE model rife-v4.22-lite/MIT, rife-ncnn-vulkan warp
 layer/MIT, QuickJS/MIT, plus permissively licensed support libraries — Brotli, bzip2, libpng,
 zlib). Portions of this software are copyright © The FreeType Project (www.freetype.org).
-All rights reserved. See [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
+All rights reserved. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 Nothing in this disclaimer or the license removes or restricts any rights or obligations you
 have under those licenses.
 

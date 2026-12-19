@@ -40,7 +40,7 @@ not provided or licensed under this document.
 
    EXCEPTION -- bundled third-party components: This restriction applies only to the
    parts of the Software authored by the copyright holder. The third-party components
-   listed in THIRD_PARTY_LICENSES are governed by their own licenses, which may grant
+   listed in THIRD_PARTY_NOTICES.md are governed by their own licenses, which may grant
    you broader rights. In particular, the FFmpeg libraries and FriBidi are licensed
    under the GNU LGPL v2.1 and are shipped as separate, dynamically linked DLLs: as
    that license requires, you may replace those DLLs with your own compatible versions
@@ -52,7 +52,7 @@ not provided or licensed under this document.
 4. Attribution and Notices
 
    The above copyright notice, this license, and the accompanying
-   THIRD_PARTY_LICENSES file (together with any third-party license texts it
+   THIRD_PARTY_NOTICES.md file (together with any third-party license texts it
    references) shall be included with all copies or redistributions of the Software.
 
 
@@ -60,7 +60,7 @@ not provided or licensed under this document.
 
    This Software incorporates third-party libraries (and may load a separately
    obtained neural-network model) that are licensed by their respective authors
-   (see THIRD_PARTY_LICENSES). Those components remain governed by their own
+   (see THIRD_PARTY_NOTICES.md). Those components remain governed by their own
    licenses; nothing in this license removes or restricts any rights or obligations
    you have under them.
 
